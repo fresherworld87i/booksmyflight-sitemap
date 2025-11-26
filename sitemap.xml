@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- HOME -->
+  <url>
+    <loc>https://booksmyflight.top/</loc>
+    <lastmod>2025-11-25T07:01:00+00:00</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <!-- POSTS -->
+  <url>
+    <loc>https://booksmyflight.top/american-airlines-flight-information-guide/</loc>
+    <lastmod>2025-11-21T16:35:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/manage-booking-booksmyflight/</loc>
+    <lastmod>2025-11-21T16:38:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/how-to-book-delta-air-lines-flight/</loc>
+    <lastmod>2025-11-21T16:53:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/united-airlines-a-simple-guide-for-everyday-travelers/</loc>
+    <lastmod>2025-11-21T16:56:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/how-to-book-a-flight/</loc>
+    <lastmod>2025-11-21T17:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/booksmyflight-seat-selection-guide/</loc>
+    <lastmod>2025-11-22T14:01:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/booksmyflight-payment-issues-support-usa/</loc>
+    <lastmod>2025-11-24T05:35:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/airline-wise-cancel-rules/</loc>
+    <lastmod>2025-11-24T05:44:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/24-hour-cancellation-rule-usa/</loc>
+    <lastmod>2025-11-25T07:01:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- PAGES -->
+  <url>
+    <loc>https://booksmyflight.top/booksmyflight-disclaimer/</loc>
+    <lastmod>2025-11-22T10:02:00+00:00</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/booksmyflight-privacy-policy/</loc>
+    <lastmod>2025-11-22T10:52:00+00:00</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/booksmyflight-terms-and-conditions/</loc>
+    <lastmod>2025-11-22T10:55:00+00:00</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/contact-booksmyflight-support-usa/</loc>
+    <lastmod>2025-11-22T11:19:00+00:00</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/about-booksmyflight-usa-affordable-flight-booking-platform/</loc>
+    <lastmod>2025-11-22T11:31:00+00:00</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+  <!-- CATEGORIES -->
+  <url>
+    <loc>https://booksmyflight.top/category/airlines-information/</loc>
+    <lastmod>2025-11-21T16:56:00+00:00</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/category/cancellation-refund/</loc>
+    <lastmod>2025-11-25T07:01:00+00:00</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://booksmyflight.top/category/flight-booking-guides/</loc>
+    <lastmod>2025-11-24T05:35:00+00:00</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <!-- AUTHOR -->
+  <url>
+    <loc>https://booksmyflight.top/author/admin/</loc>
+    <lastmod>2025-11-22T14:55:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+
+</urlset>
